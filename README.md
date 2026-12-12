@@ -20,7 +20,7 @@
 Receive automatic updates directly from GitHub Releases:  
 *Recibe actualizaciones automáticas directamente desde GitHub Releases:*
 
-[[https://img.shields.io/badge/Get%20it%20on-Obtainium-blueviolet?style=for-the-badge]](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22mx.aistudiomx.cipherhealth%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Firvingdevmx-ctrl%2Fcipher-health%22%2C%22author%22%3A%22irvingdevmx-ctrl%22%2C%22name%22%3A%22Cipher%20Health%22%7D)
+[![Get it on Obtainium](https://img.shields.io/badge/Get%20it%20on-Obtainium-blueviolet?style=for-the-badge)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22mx.aistudiomx.cipherhealth%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Firvingdevmx-ctrl%2Fcipher-health%22%2C%22author%22%3A%22irvingdevmx-ctrl%22%2C%22name%22%3A%22Cipher%20Health%22%7D)
 
 ### 2. Direct APK Download / Descarga directa (APK)
 
